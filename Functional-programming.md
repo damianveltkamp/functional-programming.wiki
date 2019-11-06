@@ -58,6 +58,6 @@ let arrayWithNoCats = animals.filter(isNotCat)
 
 console.log('These are not cats',arrayWithNoCats)
 ```
-
+[Codepen met filter functie en toegepast om een value te rejecten](https://codepen.io/damian-veltkamp/pen/gOOeMGv)
 ## Find
 Deze functie doet hetzelfde als filter, alleen krijg je als return alleen het eerste item.
