@@ -9,7 +9,7 @@ Met deze functie kan je een array transformeren in een array van dezelfde lengte
 ## FILTER
 Met deze functie transformeer je een array in een kleinere array met alleen de items waarop je filtert
 ```
-const animals = [
+let animals = [
   { name: 'name1', species: 'dog' },
   { name: 'name2', species: 'cat' },
   { name: 'name3', species: 'cat' },
