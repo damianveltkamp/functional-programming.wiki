@@ -60,4 +60,27 @@ console.log('These are not cats',arrayWithNoCats)
 ```
 [Codepen met filter functie en toegepast om een value te rejecten](https://codepen.io/damian-veltkamp/pen/OJJvYWM?editors=1111)
 ## Find
-Deze functie doet hetzelfde als filter, alleen krijg je als return alleen het eerste item.
+Deze functie doet hetzelfde als filter, alleen krijg je als return alleen het eerste item dat gevonden wordt in de array die voldoet aan de parameters.
+
+In onderstaande voorbeeld zie je in de array 2x een veryspecialanimal staan, de find functie zal alleen het eerste object terug geven en niet allebei.
+
+```
+let animals = [
+  { name: 'name1', species: 'dog' },
+  { name: 'name2', species: 'cat' },
+  { name: 'name3', species: 'cat' },
+  { name: 'name4', species: 'cat' },
+  { name: 'name5', species: 'veryspecialanimal' },
+  { name: 'name6', species: 'veryspecialanimal' },
+]
+
+let isVerySpecialAnimal = function(animal) {
+    return animal.species === 'veryspecialanimal'
+}
+
+let verySpecialAnimal = animals.find(isVerySpecialAnimal)
+
+console.log(verySpecialAnimal)
+```
+
+[Codepen met find functie](https://codepen.io/damian-veltkamp/pen/LYYdoLa?editors=1111)
