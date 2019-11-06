@@ -1,4 +1,5 @@
 # Functional programming tutorial
+Tutorial by: [Fun Fun Function](https://www.youtube.com/watch?v=BMUiFMZr7vk&list=PL0zVEGEvSaeEd9hlmCXrk5yUyqUag-n84)
 
 ## Higher-order functions
 Onderstaande functies transformeren een lijst in een ander resultaat.
@@ -38,7 +39,25 @@ console.log(cats);
 [Codepen met filter functie](https://codepen.io/damian-veltkamp/pen/gOOeMGv)
 
 ## REJECT
-Deze functie doet hetzelfde als filter maar dan omgedraaid (het haalt dus de gewenste items uit de array in plaats van alleen die items te tonen)
+In de tutorial wordt de functie reject behandeld, echter is dit niet een standaard ES6 javascipt functie. Deze functie kan alleen gebruikt worden wanneer je de [Lodash](https://lodash.com/) Javascript utility library gebruikt.
+
+Om toch hetzelfde voor elkaar te krijgen kan je gewoon gebruik maken van de filter functie op deze manier
+```
+let animals = [
+  { name: 'name1', species: 'dog' },
+  { name: 'name2', species: 'cat' },
+  { name: 'name3', species: 'cat' },
+  { name: 'name4', species: 'cat' }
+]
+
+let isNotCat = function(animal) {
+    return animal.species != 'cat'
+}
+
+let arrayWithNoCats = animals.filter(isNotCat)
+
+console.log('These are not cats',arrayWithNoCats)
+```
 
 ## Find
 Deze functie doet hetzelfde als filter, alleen krijg je als return alleen het eerste item.
