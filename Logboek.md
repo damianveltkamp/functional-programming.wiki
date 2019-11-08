@@ -26,6 +26,11 @@ Om 2 uur heb ik mijn idee bij Richard gepitcht, hij gaf mij als tip mee om goed 
 ### Fun Fun Function tutorial
 Vandaag heb ik een gedeelte van de functional programming tutorial van [Fun Fun Function](https://www.youtube.com/watch?v=BMUiFMZr7vk&list=PL0zVEGEvSaeEd9hlmCXrk5yUyqUag-n84) gevolgd en heb ik gedocumenteerd wat ik heb gedaan in mijn wiki pagina [Functional programming](https://github.com/damian1997/functional-programming/wiki/Functional-programming)
 
+### Reference vs Value
+Na het volgen van de functional programming tutorial heb ik de video [Reference vs Value](https://www.youtube.com/watch?v=-hBJz2PPIVE) gekeken.
+
+In de video werd uitgelegd dat variabelen van bijvoorbeeld type string, boolean, int en string een value opslaan, bij objecten en array's is dat niet het geval. Voor objecten en array's wordt er een referentie opgeslagen in de value van de array/object. De referentie verwijst naar een locatie in je geheugen van de code waar de "waardes" staan opgeslagen. Dit zorgt ervoor dat wanneer je de waarde van een array verandert het voor elke array/object die verwijst naar dezelfde referentie de waardes aangepast zijn.
+
 ### Node en express
 Ook heb ik gekeken hoe ik een met node en express een locale server kon draaien, echter liep ik hier al snel tegen een paar muren aan en heb ik dit voor een andere keer gelaten.
 
