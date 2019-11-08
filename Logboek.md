@@ -23,14 +23,14 @@ Om 2 uur heb ik mijn idee bij Richard gepitcht, hij gaf mij als tip mee om goed 
 
 ## 07-11
 
-## Fun Fun Function tutorial
+### Fun Fun Function tutorial
 Vandaag heb ik een gedeelte van de functional programming tutorial van [Fun Fun Function](https://www.youtube.com/watch?v=BMUiFMZr7vk&list=PL0zVEGEvSaeEd9hlmCXrk5yUyqUag-n84) gevolgd en heb ik gedocumenteerd wat ik heb gedaan in mijn wiki pagina [Functional programming](https://github.com/damian1997/functional-programming/wiki/Functional-programming)
 
-## Node en express
+### Node en express
 Ook heb ik gekeken hoe ik een met node en express een locale server kon draaien, echter liep ik hier al snel tegen een paar muren aan en heb ik dit voor een andere keer gelaten.
 
-## Schrijven van datacleaning script
+### Schrijven van datacleaning script
 Nadat ik geprobeerd had een locale server op te zetten ben ik aan de slag gegaan met het schrijven van een script waarmee ik de data van de enquete kan opschonen, hiervoor heb ik gekeken naar het voorbeeld van [Laurens](https://github.com/Razpudding/preprocessing-survey) en heb ik aan de hand van deze logica mijn eigen script geschreven.
 
-### Problemen
+#### Problemen
 Tijdens het schrijven van mijn script kwam ik tegen het probleem aan dat ik mijn csv niet kon omzetten naar JSON, ik kwam er in het begin niet achter wat er aan de hand was en dacht dat ik een fout in mn code had staan. Echter kwam ik erachter dat mijn csv een andere delimiter had dan wat d3 verwachte, ik ging dus kijken op de [Github page van d3](https://github.com/d3/d3-dsv) om er achter te komen hoe ik een andere delimiter kon aangeven. Al snel kwam ik bij de oplossing en kon ik verder met het schrijven van mijn script.
