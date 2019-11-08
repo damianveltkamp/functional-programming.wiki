@@ -118,7 +118,7 @@ Non numerical waardes
 Voor deze waardes heb ik ze op een spatie gesplit, hierdoor kon ik vervolgens doormiddel van slice de "Meer dan" verwijderen en bleef ik over met de waarde 25000. De meer dan heeft echter wel een betekenis, ik heb deze betekenis meegegeven door een object te maken waarin de waarde 25000 is en de operator het ">" teken mee geeft.
 
 #### 5000-10000
-Voor deze waarde heb ik de string gesplit op de - en heb ik vervolgens het gemiddelde berekend. Ik heb een object gemaakt met de eerste en tweede value en het gemiddelde. Hierdoor kan je altijd nog de oude waardes benaderen.
+Voor deze waarde heb ik de string gesplit op de "-". Vervolgens moest het gemiddeld nog berekend worden. Dit heb ik gedaan door een calculateAvarage functie te schrijven.
 
 ```
 function removeNonNumericals(item) {
@@ -134,5 +134,57 @@ function removeNonNumericals(item) {
         }
     }
     return item
+}
+```
+
+### Gemiddelde berekenen
+In de onderstaande functie bereken ik voor de waardes 5000-10000 het gemiddelde en stuur ik een object terug met de 2 waardes en de uitkomst van de berekening, de average.
+
+```
+function calculateAverage(item) {
+    if(item.studieschuld[1]) {
+        const val1 = parseInt(item.studieschuld[0])
+        const val2 = parseInt(item.studieschuld[1])
+        const calc = (val1 + val2) / 2
+        item.studieschuld = [
+            {
+                value1: val1.toString(),
+                value2: val2.toString(),
+                avarage: calc.toString()
+            }
+        ]
+        return item
+    } else {
+        return item
+    }
+}
+```
+
+### Schrijven van de data naar een output file
+Met de fs module kan je ook file's schrijven, dit doe je met de fs.writeFile. Ik heb de onderstaande functie geschreven voor het schrijven van een file naar een bepaald output path.
+
+#### fs.writeFata
+Aan de fs.writeFile moet een pad en naam voor het bestand meegegeven worden, dit doe ik aan de hand van mijn settings die ik eerder gezet heb. Ook geef ik een fileindex mee, dit zorgt er later voor dat ik meerdere keren het script kan uitvoeren en de file word opgeslagen met een fileindex achter de naam.
+
+#### JSON.stringify
+Nu moest de data nog omgezet worden naar JSON, dit doe ik doormiddel van json.stringify. Ik geef de data mee en zeg dat ik geen gebruik wil maken van de replacer en dat ik 4 characters wil gebruiken voor de whitespace zodat de file beter te lezen valt. De data wordt vervolgens encoded door het utf-8 om de tekens op te slaan.
+
+#### Controleren of het bestand niet al bestaat
+Vervolgens moet er gekeken worden of er niet all een bestand in de output folder staat, wanneer dit wel het geval is wordt er bij de fileindex 1 opgeteld, de file wordt vervolgens correct opgeslagen en er staan dan dus nog een file in de output folder.
+
+```
+function writeData(data) {
+    fs.writeFile(settings.outputPath + settings.outputFileName +".json",
+        JSON.stringify(data,null,4),
+        { encoding: 'utf8', flag: 'wx'},
+        function(err) {
+            if (err && err.code == "EEXIST") {
+                writeDataFile(data, ++fileIndex)
+            } else if (err) {
+                return console.log(err)
+            } else {
+                console.log("The file was saved!")
+            }
+        })
 }
 ```
