@@ -1,4 +1,9 @@
-# Functional programming tutorial
+# Functional programming
+Functional programming is een manier van code schrijven waarin geen rekening wordt gehouden met states, deze manier van het schrijven van code is vele malen minder gevoelig voor bugs. Bij functional programming is het belangrijk dat een functie maar 1 ding doet, het kan dus niet zijn dat 1 functie 3 verschillende taken heeft. Een functie moet ook altijd een waarde terug geven doormiddel van een return. 
+
+Functional programming is handig wanneer je een kleiner project aan het bouwen bent, wanneer je een groot project maakt is het beter om object oriented te gaan schrijven.
+
+## Fun Fun Function tutorial
 Tutorial by: [Fun Fun Function](https://www.youtube.com/watch?v=BMUiFMZr7vk&list=PL0zVEGEvSaeEd9hlmCXrk5yUyqUag-n84)
 
 ## Higher-order functions
