@@ -39,3 +39,15 @@ Nadat ik geprobeerd had een locale server op te zetten ben ik aan de slag gegaan
 
 #### Problemen
 Tijdens het schrijven van mijn script kwam ik tegen het probleem aan dat ik mijn csv niet kon omzetten naar JSON, ik kwam er in het begin niet achter wat er aan de hand was en dacht dat ik een fout in mn code had staan. Echter kwam ik erachter dat mijn csv een andere delimiter had dan wat d3 verwachte, ik ging dus kijken op de [Github page van d3](https://github.com/d3/d3-dsv) om er achter te komen hoe ik een andere delimiter kon aangeven. Al snel kwam ik bij de oplossing en kon ik verder met het schrijven van mijn script.
+
+
+## 08-11
+
+### Cleandata script uitleg schrijven
+Vanochtend ben ik begonnen met het schrijven van een uitleg over mijn data cleaning script. Voor elke functie heb ik een klein stukje tekst getypt die uitleg geeft over de code, hierdoor kan ik zometeen gemakkelijk aantonen dat ik de materie snap.
+
+### Ophalen data uit API async functions
+In de middag heb ik mij bezig gehouden met het schrijven van async functies om vervolgens data uit de api op te halen.
+
+### Opschonen cleandata script
+Aan de hand van de feedback die ik gekregen had van Danny heb ik mijn cleandata script opgeschoond, in het oude script gebruikte ik nog regelmatig if else statements, deze heb ik omgeschreven naar de ES6 manier van het schrijven van if else statements.
