@@ -163,7 +163,7 @@ function calculateAverage(item) {
 ### Schrijven van de data naar een output file
 Met de fs module kan je ook file's schrijven, dit doe je met de fs.writeFile. Ik heb de onderstaande functie geschreven voor het schrijven van een file naar een bepaald output path.
 
-#### fs.writeFata
+#### fs.writeFile
 Aan de fs.writeFile moet een pad en naam voor het bestand meegegeven worden, dit doe ik aan de hand van mijn settings die ik eerder gezet heb. Ook geef ik een fileindex mee, dit zorgt er later voor dat ik meerdere keren het script kan uitvoeren en de file word opgeslagen met een fileindex achter de naam.
 
 #### JSON.stringify
