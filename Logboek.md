@@ -51,3 +51,8 @@ In de middag heb ik mij bezig gehouden met het schrijven van async functies om v
 
 ### Opschonen cleandata script
 Aan de hand van de feedback die ik gekregen had van Danny heb ik mijn cleandata script opgeschoond, in het oude script gebruikte ik nog regelmatig if else statements, deze heb ik omgeschreven naar de ES6 manier van het schrijven van if else statements.
+
+## 11-11
+
+### Introductie les D3
+Vandaag hebben we uitleg gekregen over de werking van D3, in de presentatie liet Laurens zien hoe je met D3 kan werken om data visualisaties te maken.
