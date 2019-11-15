@@ -63,3 +63,35 @@ function drawCountries(svg, path) {
     })
 }
 ```
+
+## Plotten can circles op de map
+Nu de map getekend is in de svg kan ik beginnen met het plotten van mijn circles, maar eerst moet ik afwachten totdat mijn fetch voltooid is, dit doe ik door gebruik te maken van await. (await kan alleen op async functies)
+Wanneer ik de data binnen heb ga ik voor elke entry in de data een "bubble" plotten, dit doe ik met de functie plotBubbles. Aan de functie geef ik de svg, het te gebruiken object en de projection mee.
+```
+const data = await getFeatures('/data/output/geoJsonData_0.json')
+    data.forEach(country => {
+        plotBubbles(svg,country.featureObj,mapSettings.projection)
+    })
+```
+
+Als eerst begin ik met het aangeven van de radius die ik wil gebruiken voor mijn bubbles, dit doe ik door gebruik te maken van de d3scaleLinear functie. Deze functie verwacht een domain en een range terug te krijgen. De domain is de laagste en de hoogste waarde uit de set, in de range geef ik aan vanaf welke pixels ik hem wil gaan schalen, in dit geval loopt de range van 0px tot 50px.
+```
+function plotBubbles(svg, data, projection) {
+
+        // TODO domain dynamisch aan de hand van de data populaten, niet hardcoded 10000 entries
+        var radius = d3.scaleLinear()
+            .domain([0, 10000])
+            .range([0, 50]);
+
+        svg
+            .selectAll('circles')
+            .data([data])
+            .enter()
+            .append('circle')
+            .attr('class', data.country)
+            .attr('cx', function (d) { return projection(d.coordinates)[0] })
+            .attr('cy', function (d) { return projection(d.coordinates)[1]; })
+            .attr("r", function(d) { return radius(d.amount); })
+            .style('fill', '#002951')
+    }
+```
