@@ -73,8 +73,14 @@ const data = await getFeatures('/data/output/geoJsonData_0.json')
         plotBubbles(svg,country.featureObj,mapSettings.projection)
     })
 ```
-
+### Scaling radius instellen
 Als eerst begin ik met het aangeven van de radius die ik wil gebruiken voor mijn bubbles, dit doe ik door gebruik te maken van de d3scaleLinear functie. Deze functie verwacht een domain en een range terug te krijgen. De domain is de laagste en de hoogste waarde uit de set, in de range geef ik aan vanaf welke pixels ik hem wil gaan schalen, in dit geval loopt de range van 0px tot 50px.
+
+### Aanmaken van de bubbles
+Vervolgens selecteer ik alle circles, net zoals bij het opbouwen van de map worden er nu circle objecten aangemaakt door gebruik te maken van .enter en append. De circles moeten op de juiste plek op de kaart vertoond worden, dit doe ik door het instellen van een cx en een cy waarde, deze worden gepopulate aan de hand van het d.coordinates object waarin een long/lat staan opgeslagen.
+
+### Radius meegeven
+Nu de bubbles op de juiste plek op de kaart zijn geplot kan ik ze gaan schalen, dit doe ik aan de hand van de aangegeven radius, vervolgens geef ik de waarde d.amount mee. Deze waarde bepaalt vervolgens hoe groot hij geschaald moet worden.
 ```
 function plotBubbles(svg, data, projection) {
 
