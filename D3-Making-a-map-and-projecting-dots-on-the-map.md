@@ -5,10 +5,10 @@
 * topoJson
 
 ## Gebruikte resources
-[Laurens, voorbeeld](https://beta.vizhub.com/Razpudding/b42c2072180348658542212b91614b82?edit=files&file=index.js)
-[Bubblemap template](https://www.d3-graph-gallery.com/graph/bubblemap_template.html)
-[d3 projection github](https://github.com/d3/d3-geo)
-[Plotting points on a map](http://bl.ocks.org/phil-pedruco/7745589)
+* [Laurens, voorbeeld](https://beta.vizhub.com/Razpudding/b42c2072180348658542212b91614b82?edit=files&file=index.js)
+* [Bubblemap template](https://www.d3-graph-gallery.com/graph/bubblemap_template.html)
+* [d3 projection github](https://github.com/d3/d3-geo)
+* [Plotting points on a map](http://bl.ocks.org/phil-pedruco/7745589)
 
 ## Map opbouwen
 Ik begin met het require'n van de d3 module, ook haal ik mijn feature's op en geef ik een paar instellingen voor de map mee aan de mapSettings variable. Ik selecteer ook de svg waarin ik de projection ga injecteren.
